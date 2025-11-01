@@ -1,0 +1,17 @@
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - cd Web_login
+        - npm install
+    build:
+      commands:
+        - npm run build
+  artifacts:
+    baseDirectory: Web_login/dist
+    files:
+      - '**/*'
+  cache:
+    paths:
+      - Web_login/node_modules/**/*
